@@ -48,7 +48,7 @@ List all the pods (only 1 should be present)
 
 Scale the deployment to create 5 pods
 
-`kubectl scale deployemnts hello-server --replicas=5`
+`kubectl scale deployments hello-server --replicas=5`
 
 
 List all pods
