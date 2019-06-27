@@ -1,6 +1,4 @@
-Sign up google cloud 
-
-cloud.google.com
+Sign up Google cloud at - https://cloud.google.com/ 
 
 enable “Kubernetes Engine API” under API and services
 Open Cloud shell
