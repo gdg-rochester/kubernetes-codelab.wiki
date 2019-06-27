@@ -1,23 +1,23 @@
 Sign up Google cloud at - https://cloud.google.com/ 
 
-enable “Kubernetes Engine API” under API and services
+Enable “Kubernetes Engine API” under API and services
 Open Cloud shell
 
-setting up the compute zone
+Setting up the compute zone
 `gcloud config set compute/zone us-central1-a`
 
 
-To Create VM cluster to host pods
+Create VM cluster to host pods
 
 `gcloud container clusters create gdg-demo`
 
 
-to get authentication credentials to interact with the cluster.
+Get authentication credentials to interact with the cluster.
 
 `gcloud container clusters get-credentials gdg-demo`
 
 
-use the public container and create a new deployment “hello-server” 
+Use the public container and create a new deployment “hello-server” 
 
 `kubectl run hello-server --image=gcr.io/google-samples/hello-app:1.0 --port 8080`
 
@@ -25,7 +25,7 @@ List all deployments
 
 `kubectl get deployments`
 
-Create new service “load balancer” 
+Create new service of type “load balancer” 
 
 `kubectl expose deployment hello-server --type="LoadBalancer"`
 
@@ -39,14 +39,14 @@ Inspect new server by
 `kubectl get service hello-server`
 
 
-open http://external-ip:8080 in new browser 
+Open http://external-ip:8080 in new browser 
 
 List all the pods (only 1 should be present)
 
 `kubectl get pods`
 
 
-scale the deployment to create 5 pods
+Scale the deployment to create 5 pods
 
 `kubectl scale deployemnts hello-server --replicas=5`
 
@@ -56,7 +56,7 @@ List all pods
 `kubectl get pods`
 
 
-scale down to 3 pods
+Scale down to 3 pods
 
 `kubectl scale deployments hello-server --replicas=3`
 
@@ -66,7 +66,7 @@ List all pods to confirm the scale down
 `kubectl get pods`
 
 
-clean up the resources 
+Clean up the resources 
 
 `gcloud container clusters delete gdg-demo`
 
